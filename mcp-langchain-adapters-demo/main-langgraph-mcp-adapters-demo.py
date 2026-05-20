@@ -15,7 +15,7 @@ llm = ChatOpenAI(temperature=0)
 stdio_server_params = StdioServerParameters(
     command="python",
     args=[
-        "/Users/behzad.pirvali/src/udemy/mcp/langchain-mcp-adapters-demo/servers/math_server.py"
+        "./servers/math_server.py"
     ],
 )
 
